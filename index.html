@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jokenpô</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="container">
+
+        <h1>JokenPô</h1>
+
+        <div class="buttons">
+            <button id="pedra" onclick="playDoJogador ('pedra')">&#x1f44a;</button>
+            <button id="papel" onclick="playDoJogador ('papel')">&#x1f590;</button>
+            <button id="tesoura" onclick="playDoJogador ('tesoura')">&#x270c;</button>
+        </div>
+
+        <p class="resultado"></p>
+
+        <div class="placar">
+            <p class="sua-pontuacao">Sua Pontuação: <span id="jogador">0</span></p>
+            <p class="seus-empate">Empate: <span id="empate">0</span></p>
+            <p class="pontuacao-maquina">Pontuação da CPU: <span id="maquina">0</span></p>
+        </div>
+
+    </section>
+
+</body>
+<script src="index.js"></script>
+
+</html>
